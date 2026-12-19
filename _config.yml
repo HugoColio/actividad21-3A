@@ -1,0 +1,44 @@
+name: Hugo Colio | Estudio Creativo
+description: Portfolio de fotografía urbana, diseño web y proyectos visuales
+avatar: /images/avatar.png
+
+footer-links:
+  dribbble:
+  email: estudio@hugocolio.es
+  facebook:
+  flickr:
+  github: HugoColio
+  instagram: hugocolio_foto
+  linkedin:
+  pinterest:
+  rss: rss
+  twitter:
+  stackoverflow:
+  youtube:
+
+url: https://netlify.app
+baseurl: ""
+
+permalink: /:title/
+version: v1.2.0
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+
+sass:
+  style: :expanded
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - CNAME
