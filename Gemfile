@@ -1,3 +1,4 @@
-source "https://ruby '3.3.0'
+source 'https://rubygems.org'
+ruby '3.3.0'
 gem 'github-pages'
-gem "webrick", "~> 1.7"
+gem 'webrick', '~> 1.7'
