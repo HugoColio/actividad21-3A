@@ -17,7 +17,7 @@ footer-links:
   youtube:
 
 url: https://netlify.app
-baseurl: ""
+baseurl: https://netlify.app
 
 permalink: /:title/
 version: v1.2.0
